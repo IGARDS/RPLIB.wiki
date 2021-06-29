@@ -5,6 +5,7 @@
 ### Instance Format
 
 ```javascript
-{ "obj": numeric // objective value defined from the linear ordering problem 
+{ 
+    "obj": numeric // objective value defined from the linear ordering problem 
 }
 ```
